@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>参加表明メーカー</title>
+
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 10px;
+    }
+
+    input, button {
+      width: 100%;
+      margin-bottom: 10px;
+      font-size: 16px;
+    }
+
+    canvas {
+      width: 100%;
+      height: auto;
+    }
+
+    /* チェックボックス */
+    .check {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+
+    .check input {
+      width: 20px;
+      height: 20px;
+      margin: 0;
+    }
+
+    .check span {
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+
+<input type="text" id="name" placeholder="名前">
+<input type="text" id="work" placeholder="作品名">
+<input type="text" id="chara" placeholder="キャラ名">
+
+<label class="check">
+  <input type="checkbox" id="cosplay">
+  <span>コスプレ</span>
+</label>
+
+<label class="check">
+  <input type="checkbox" id="camera">
+  <span>カメラ</span>
+</label>
+
+<input type="file" id="photo">
+
+<button onclick="generate()">画像生成</button>
+<button onclick="download()">ダウンロード</button>
+
+<canvas id="canvas" width="2048" height="2048"></canvas>
+
+<script src="script.js"></script>
+
+</body>
+</html>
